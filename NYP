@@ -1,0 +1,106 @@
+using System;
+
+/*public class Program
+{
+    static void Main(string[] args)
+    {
+        ekranayaz(); 
+    }
+
+    public static void ekranayaz()  
+    {
+        string ogr_no = "243021071064";
+        string Ad = "Mustafa Fidan";
+
+        Console.WriteLine("Öğrenci Numarası: " + ogr_no);
+        Console.WriteLine("Öğrencinin:" + Ad);
+    }
+}
+*/
+
+
+/*public class Program
+{
+    static void Main(string[] args)
+    {
+        String Meto = (sayiDonder(58, "Mustafa"));
+        Console.WriteLine(Meto);
+    }
+
+    static void Ekranayaz()
+    {
+        Console.WriteLine("Mustafa Fidan");
+    }
+
+    static String sayiDonder(int sayi, String isim)
+    {
+        return string.Format("ogrenci no = {0} isim = {1}", sayi, isim);
+    }
+}
+*/
+/*class Program
+{
+    static int TOPLAMAİSLEMİ(int SAYİ1, int SAYİ2)
+    {
+        int toplam = SAYİ1 + SAYİ2;
+        return toplam;
+    }
+
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Birinci sayıyı girin: ");
+        int sayi1 = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("İkinci sayıyı girin: ");
+        int sayi2 = Convert.ToInt32(Console.ReadLine());
+
+        int sonuc = TOPLAMAİSLEMİ(sayi1, sayi2);
+
+        Console.WriteLine("Toplam: " + sonuc);
+    }
+}
+*/
+class Program
+{
+        static int ENBUYUKSAYİYİBUL(int sayi1, int sayi2, int sayi3)
+        {
+
+
+     
+
+            int ENBUYUK = sayi1;
+
+            if (sayi2 > ENBUYUK)
+                ENBUYUK = sayi2;
+
+            if (sayi3 > ENBUYUK)
+                ENBUYUK = sayi3;yt f
+
+            return ENBUYUK;
+        }
+
+        static void Main(string[] args)
+        {
+         
+            Console.WriteLine("Birinci sayıyı girin: ");
+            int sayi1 = Convert.ToInt32(Console.ReadLine());
+            Console.Write("İkinci sayıyı girin: ");
+            int sayi2 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("üçüncü sayıyı girin: ");
+            int sayi3 = Convert.ToInt32(Console.ReadLine());
+
+
+
+            int enBuyuk = ENBUYUKSAYİYİBUL(sayi1, sayi2, sayi3);
+
+            Console.WriteLine("En büyük sayı:"+enBuyuk);
+
+          
+
+            Console.WriteLine("En büyük sayı: " + enBuyuk);
+        }
+}
+
+    
+
+
